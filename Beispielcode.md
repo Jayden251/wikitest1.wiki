@@ -1,1 +1,1 @@
-<script src="https://gist.github.com/Jayden251/36828f9285aca63f4c20fd5940989502.js"></script>
+[https://gist.github.com/Jayden251/36828f9285aca63f4c20fd5940989502.js](https://gist.github.com/Jayden251/36828f9285aca63f4c20fd5940989502.js)
